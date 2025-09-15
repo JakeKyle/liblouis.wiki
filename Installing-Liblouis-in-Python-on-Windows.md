@@ -56,7 +56,7 @@ Tested with Python 3.13 and liblouis 3.35.0.
     ⠠⠓⠑⠇⠇⠕⠀⠠⠸⠺⠖
     ```
 
-    NOTE: in order for louis to find the braille tables you either need to set a Windows Environment Variable called ```LOUIS_TABLEPATH``` to the path of the folder where liblouis tables are located on your computer or you need to use the full path to the first table in the list of tables given as the first argument in call to function: louis.translateString()
+    NOTE: In order for louis to find the braille tables you either need to set a Windows Environment Variable called ```LOUIS_TABLEPATH``` to the path of the folder where liblouis tables are located on your computer or you need to use the full path to the first table in the list of tables given as the first argument in call to function: louis.translateString()
 
 
 
