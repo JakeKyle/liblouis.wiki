@@ -8,13 +8,13 @@ These steps are a temporary solution while we wait for liblouis to be available 
 1. Find the python directory within this.
 1. Create a ```pyproject.toml``` file here with minimal contents:
 
-```
-[build-system]
-requires = ["setuptools", "wheel"]
-build-backend = "setuptools.build_meta"
-```
+    ```
+    [build-system]
+    requires = ["setuptools", "wheel"]
+    build-backend = "setuptools.build_meta"
+    ```
 
-(this is a new step necessary because pip is deprecating using setup.py)
+    (this is a new step necessary because pip is deprecating using setup.py)
 1. Navigate to louis directory within the python directory of liblouis source code.
 1. Find the __init__.py.in file within this.
 1. Find and edit the following string "###LIBLOUIS_SONAME###" to full path of dll eg. "C:\\user\\name\\liblouis-win64\\bin\\liblouis.dll" (you need to escape backslashes)
