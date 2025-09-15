@@ -6,7 +6,7 @@ These steps are a temporary solution while we wait for liblouis to be available 
 1. Note the full path to liblouis.dll in the bin directory of this.
 1. Download and extract the latest liblouis source code from same page.
 1. Find the python directory within this.
-1. Create a pyproject.toml file here with contents:
+1. Create a ```pyproject.toml``` file here with minimal contents:
 
 ```
 [build-system]
