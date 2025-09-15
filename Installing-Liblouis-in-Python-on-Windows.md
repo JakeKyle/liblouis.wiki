@@ -2,7 +2,7 @@
 
 These steps are a temporary solution while the liblouis python package is being updated on PyPI - see [Issue #1700](https://github.com/liblouis/liblouis/issues/1700).
 
-Tested with Python 3.13 and liblouis 3.35.0.
+Tested with Python 3.13 and liblouis 3.35.0 on Windows 11.
 
 1. Download and extract the latest liblouis Windows build from link on this page https://liblouis.io/downloads/.
 
