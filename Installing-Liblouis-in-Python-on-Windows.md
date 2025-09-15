@@ -11,7 +11,7 @@ Tested with Python 3.13 and liblouis 3.35.0.
 1. Note the full path to ```liblouis.dll``` file in the bin directory of this.
 1. Download and extract the latest liblouis source code from same page (https://liblouis.io/downloads/).
 1. Find the python directory within this.
-1. Create a file called ```pyproject.toml``` with minimal contents:
+1. Create a file here called ```pyproject.toml``` with minimal contents:
 
     ```
     [build-system]
