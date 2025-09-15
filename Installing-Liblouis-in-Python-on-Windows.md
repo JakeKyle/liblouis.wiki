@@ -1,12 +1,17 @@
 # Installing Liblouis in Python on Windows
 
-These steps are a temporary solution while we wait for liblouis to be available as a python package on PyPI - see here [Issue #1700](https://github.com/liblouis/liblouis/issues/1700).
+These steps are a temporary solution while the liblouis python package is being updated on PyPI - see [Issue #1700](https://github.com/liblouis/liblouis/issues/1700).
 
-1. Download and extract the latest liblouis Windows build from link on this page https://liblouis.io/downloads/. Choose the one ending ```win32.zip```  or ```win64.zip``` depending on whether you are installing for 32 bit or 64 bit Python. 
+Tested with Python 3.13 and liblouis 3.35.0.
+
+1. Download and extract the latest liblouis Windows build from link on this page https://liblouis.io/downloads/.
+
+    Choose the one ending ```win32.zip```  or ```win64.zip``` depending on whether you are installing for 32 bit or 64 bit Python. 
+
 1. Note the full path to ```liblouis.dll``` file in the bin directory of this.
 1. Download and extract the latest liblouis source code from same page (https://liblouis.io/downloads/).
 1. Find the python directory within this.
-1. Create a ```pyproject.toml``` file here with minimal contents:
+1. Create a file called ```pyproject.toml``` with minimal contents:
 
     ```
     [build-system]
@@ -14,7 +19,8 @@ These steps are a temporary solution while we wait for liblouis to be available 
     build-backend = "setuptools.build_meta"
     ```
 
-    (this is a new step necessary because pip is deprecating using setup.py)
+    (this is a new step necessary since the removal of ```distutils``` module from Python 3.12+)
+
 1. Navigate to louis directory within the python directory of liblouis source code.
 1. Find the ```__init__.py.in``` file within this and open in a text editor.
 1. Find and edit the following string:
@@ -23,7 +29,7 @@ These steps are a temporary solution while we wait for liblouis to be available 
 
     to the full path of the liblouis.dll file noted above
 
-    e.g. ```"C:\\user\\name\\liblouis-win64\\bin\\liblouis.dll"```
+    e.g. ```"C:\\user\\[name]\\liblouis-win64\\bin\\liblouis.dll"```
 
     (you need to use double backslashes or single forward slashes)
 
