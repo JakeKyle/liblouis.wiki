@@ -33,7 +33,7 @@ Tested with Python 3.13 and liblouis 3.35.0.
 
     (you need to use double backslashes or single forward slashes)
 
-1. Save this file as ```__init__.py``` (removing "in" extension)
+1. Save this file as ```__init__.py``` (removing ".in" extension)
 1. Open a Command Prompt in the liblouis source code python directory and run this command:
 
     ```pip install .```
