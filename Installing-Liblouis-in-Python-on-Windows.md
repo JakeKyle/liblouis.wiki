@@ -38,7 +38,7 @@ Tested with Python 3.13 and liblouis 3.35.0.
 
     ```pip install .```
 
-    The ```.``` (period) instructs pip to look for a ```pyproject.toml``` in the current directory and use the build system defined therein.
+    This instructs pip to look for a ```pyproject.toml``` in the current directory and use the build system defined therein.
    
     The liblouis python module called ```louis``` should now be installed in your Python and can be used in a python script as follows:
 
