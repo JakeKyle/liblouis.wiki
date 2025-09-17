@@ -27,7 +27,7 @@ Tested with Python 3.13 and liblouis 3.35.0 on Windows 11.
 
     ```"###LIBLOUIS_SONAME###"```
 
-    to the full path of the liblouis.dll file noted above
+    to the full path of the ```liblouis.dll``` file on your computer noted above.
 
     e.g. ```"C:\\user\\[name]\\liblouis-win64\\bin\\liblouis.dll"```
 
